@@ -1,0 +1,22 @@
+# Vendor (dependencias de Composer)
+vendor/
+
+# Archivos generados por Drupal
+web/sites/*/files
+web/sites/*/private
+
+# Configuración local
+web/sites/*/settings.local.php
+
+# Cache y temporales
+web/sites/*/php
+web/sites/*/services.local.yml
+
+# Logs
+*.log
+
+# IDE / SO
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
